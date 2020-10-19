@@ -1,7 +1,7 @@
 Welcome to the minions wiki!
 
-- Django
+- [Django](https://github.com/LightAllWorld/minions/wiki/Django)
 
 - [Docker](https://github.com/LightAllWorld/minions/wiki/Docker)
 
-- Kubernetes
+- [Kubernetes](https://github.com/LightAllWorld/minions/wiki/Kubernetes)
