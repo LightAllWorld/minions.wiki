@@ -1,5 +1,3 @@
-**Wellcome Kubernetes documentation!**
-
 ### Reference site
 
 - https://kubernetes.io/ko/docs/concepts/overview/what-is-kubernetes/
