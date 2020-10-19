@@ -3,11 +3,11 @@
 ## Documentation
 
 **Docker**<br>
-* [[Docker]]
+* [[Docker_ref]]
 
 **Django**<br>
-* [[Django]]
+* [[Django_ref]]
 
 **Kubernetes**<br>
-* [[Kubernetes]]
 * [[Kube_base]]
+* [[Kube_ref]]
