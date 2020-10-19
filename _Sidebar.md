@@ -1,9 +1,12 @@
 [[Home]]
 
+## Documentation
 
-**Docker**
-*[[Docker]]
+**Docker**<br>
+* [[Docker]]
 
-**Django**
+**Django**<br>
+* [[Django]]
 
-**Kubernetes**
+**Kubernetes**<br>
+* [[Kubernetes]]
