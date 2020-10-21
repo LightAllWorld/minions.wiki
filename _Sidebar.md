@@ -7,6 +7,7 @@
 * [[Docker_ref]]
 
 **Django**<br>
+* [[Django_base]]
 * [[Django_ref]]
 
 **Kubernetes**<br>
