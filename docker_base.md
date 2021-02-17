@@ -32,4 +32,5 @@
 ***
 ### Docker Image 만들기
 - Image를 생성하기에 앞서 DockerHub에 계정이 없다면 계정생성 필수.
+- docker tag \<Docker image name:tag name> <new image name:tag name>
 - 이미지화 하려는 컨테이너를 중지 후 "docker push \<Docker Registry URL>/\<Image name>:<Tag>" 를 통해 Docker Hub에 Push 진행.
